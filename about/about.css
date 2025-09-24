@@ -1,0 +1,71 @@
+/* Import common styles */
+@import url('../shop/common.css');
+
+/* About Page Styling */
+.about-page {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+  color: white;
+  text-align: center;
+}
+
+.page-title {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: gold;
+}
+
+.page-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  color: #f9f9f9;
+}
+
+.about-content {
+  text-align: left;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 40px;
+  border-radius: 12px;
+  border: 2px solid gold;
+  line-height: 1.8;
+}
+
+.about-content h2 {
+  margin: 20px 0 15px;
+  color: gold;
+}
+
+.about-content p {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.about-content ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.about-content ul li {
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.about-content ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: gold;
+  font-weight: bold;
+}
+
+footer {
+  background: #111;
+  color: #bbb;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  margin-top: 40px;
+}

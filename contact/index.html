@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Wedding Bliss</title>
+  <link rel="stylesheet" href="contact.css">
+  <!-- Font Awesome CDN for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">WEDDING<span>BLISS</span></div>
+    <nav>
+      <a href="../Wedding-store/index.html">Home</a>
+      <a href="../shop/index.html">Shop</a>
+      <a href="../cart/index.html">Cart</a>
+      <a href="../about/index.html">About</a>
+      <a href="index.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Contact Form -->
+  <section class="contact-section">
+    <h1>Get in Touch</h1>
+    <p>Have questions or want to plan your perfect wedding? Send us a message!</p>
+
+    <form id="contactForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+
+    <p id="formMessage"></p>
+
+    <!-- Social Media Links -->
+    <div class="social-links">
+      <a href="https://www.facebook.com/yourpage" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/yourpage" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Wedding Bliss. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

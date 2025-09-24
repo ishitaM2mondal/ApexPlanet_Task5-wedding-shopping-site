@@ -1,0 +1,96 @@
+# 👰 WeddingBliss – Responsive Wedding Shopping Web App  
+
+This project is a **wedding-themed e-commerce website** built using **HTML, CSS, and JavaScript**.  
+It demonstrates **multi-category product listings**, a **shopping cart**, and **interactive UI components** with responsive and optimized design.  
+
+---
+
+## 📌 Tasks Overview  
+
+### ✅ Task 5 – Final Project & Optimization  
+**Objective:** Build a comprehensive, fully functional web app and ensure performance, responsiveness, and cross-browser compatibility.  
+
+**Actions:**  
+- Developed a **complete e-commerce web app** with **multi-category products, shopping cart, login, and interactive UI components** using HTML, CSS, and JavaScript  
+- Ensured **cross-browser compatibility** by testing and fixing display issues on **Chrome, Firefox, Safari**, and mobile browsers  
+- Implemented **responsive design** for mobile, tablet, and desktop using **CSS Grid, Flexbox, and media queries**  
+- Optimized performance by:  
+  - **Minifying CSS and JavaScript files**  
+  - Applying **lazy loading for images**  
+  - **Reducing HTTP requests** and optimizing asset sizes  
+  - Ensuring **fast load times** and smooth interactions  
+
+📂 Folder: `Task5/`  
+
+---
+
+## 🛠️ Technologies Used 
+
+- **HTML5** → Semantic structure & multi-page layout  
+- **CSS3** → Styling, Flexbox, Grid & Media Queries for responsiveness  
+- **JavaScript (Vanilla JS)** →  
+  - DOM Manipulation & Event Handling  
+  - Shopping cart logic & dynamic updates  
+  - Form validation & interactivity  
+
+---
+
+## 📂 Project Structure  
+
+```
+WeddingBliss/
+│── index.html # Main homepage
+│── index.css # Homepage styles
+│── script.js # Homepage scripts
+│── shop/ # Shop & category folder
+│ ├── index.html
+│ ├── shop.css
+│ ├── script.js
+| |── common.css
+│ ├── dresses/
+| |  |── dresses.css
+| |  |── index.html
+│ ├── jewellery/
+| |  |── jewellery.css
+| |  |── index.html
+│ ├── footwear/
+| |  |── footwear.css
+| |  |── index.html
+│── cart/ # Cart page
+│ ├── cart.html
+│ ├── cart.css
+│ ├── cart.js
+│── about/ # About page
+│ ├── about.html
+│ ├── about.css
+│── contact/ # Contact page
+│ ├── contact.html
+│ ├── contact.css
+│ ├── contact.js
+│── images/ # Product & UI assets
+│ ├── dresses/
+│ ├── jewellery/
+│ ├── footwear/
+│ ├── bg.png
+│── README.md # Documentation
+```
+
+---
+
+## 🎯 Learning Outcomes  
+
+- Learned how to **build multi-page responsive websites** for e-commerce  
+- Gained experience in **creating interactive shopping carts, form validation, and dynamic UI updates**  
+- Practiced **DOM manipulation, event handling, and error handling** in JavaScript  
+- Improved skills in **CSS Grid, Flexbox, and media queries** for responsive design  
+- Gained practical experience in **performance optimization, minification, and lazy loading**  
+- Strengthened ability to **organize large projects** into scalable folder structures  
+
+---
+
+## 🙏 Acknowledgement  
+
+This repository documents my **personal project / internship learning journey** in web development.  
+I sincerely thank mentors and online resources for **guiding me through e-commerce concepts, responsive design, optimization techniques, and interactive web development**.  
+
+
